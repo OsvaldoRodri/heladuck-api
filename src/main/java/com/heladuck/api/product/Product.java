@@ -32,8 +32,9 @@ public class Product {
     @Column(nullable = false)
     private Boolean active;
 
-    @Column(nullable = false)
+    @Column(nullable = false, updatable = false)
     private LocalDateTime createdAt;
+
 
     // Default Constructor (Requirement)
 
@@ -104,6 +105,7 @@ public class Product {
         this.name = name;
     }
 
+    @PrePersist
     public void onCreate() {
         createdAt = LocalDateTime.now();
     }

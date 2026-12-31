@@ -9,4 +9,5 @@ public interface ProductRepository extends JpaRepository<Product, Long> {
     List<Product> findByNameContainingIgnoreCase (String text);
     List<Product> findByStockLessThan (Integer limit);
     List<Product> findByCategory (Category categoryName);
+
 }

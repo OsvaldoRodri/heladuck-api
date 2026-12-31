@@ -8,6 +8,6 @@ public class HeladuckApiApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(HeladuckApiApplication.class, args);
-	}	
+	}
 
 }
